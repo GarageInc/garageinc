@@ -15,7 +15,7 @@ Frontend: React/Vue, Next.js, TypeScript, Wagmi, Ethers
 Backend: Rust, Node.js,C# (.NET)
 Blockchain: Solana, Ethereum, Cosmos, TON, Monero, Tron
 
-**Developed Projects:** app.silentswap.com, haqq.network, gun.fun, ankrscan.io, xdefi.io, app.santiment.net
+**Developed Projects:** app.silentswap.com, haqq.network, gun.fun, ankrscan.io, xdefi.io, app.santiment.net, trade.thepitapp.xyz
 
 📧 rinatficht@gmail.com | 💬 https://t.me/rfihtengolts | https://www.linkedin.com/in/rfihtengolts/
 
