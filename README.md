@@ -1,6 +1,11 @@
 ![GitHub Views](https://komarev.com/ghpvc/?username=garageinc)
 
-**Senior Blockchain Developer, 12+ years experience (9+ years Web3)** | **$50+/hour** 
+**Senior Blockchain Developer, 12+ years experience (9+ years Web3)** | **$20+/hour** 
+
+What I am looking for
+I am looking for a remote part-time/full-time job with a payment of at least $20 per hour, with a flexible schedule, and no requirement to visit an office. I am registered as self-employed but can open an individual entrepreneur (IE) account. I am considering relocating abroad.
+
+Contact Me via Telegram: https://t.me/rfihtengolts
 
 **Core Expertise:**
 • Full-stack DeFi/Web3 development (contracts → frontend → backend): Solana, Ethereum, BTC, Tron, Ton
